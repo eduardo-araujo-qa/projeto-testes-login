@@ -47,3 +47,13 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+
+## 7. Resultado obtido
+
+O sistema validou corretamente as credenciais informadas, realizou a autenticação do usuário com sucesso e o direcionou para a área principal do aplicativo.
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu ao resultado esperado.

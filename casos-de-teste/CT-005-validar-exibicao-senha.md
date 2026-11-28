@@ -21,18 +21,19 @@ A tela de login deve estar disponível no cenário simulado.
 ## 4. Dados de teste
 
 - **Campo e-mail:** eduardo.teste@email.com
-- **Campo senha:** SenhaForte@123
+- **Campo senha:** Senha@123
+  
 ## 5. Passos para execução
 
 1. Acessar a tela de login.
-2. Informar um endereço de e-mail com formato inválido.
+2. Informar um endereço de e-mail com formato válido.
 3. Preencher o campo de senha.
-4. Acionar o botão de login.
-5. Verificar o comportamento apresentado pelo sistema.
+4. Clicar no ícone de "olho".
+5. Verificar se a senha é apresentada sem o mascaramento.
 
 ## 6. Resultado esperado
 
-O sistema deve impedir a tentativa de autenticação e apresentar uma mensagem informando que o e-mail é inválido.
+O sistema deve apresentar a senha digitada sem o mascaramento por asteristicos.
 
 ## 7. Resultado obtido
 

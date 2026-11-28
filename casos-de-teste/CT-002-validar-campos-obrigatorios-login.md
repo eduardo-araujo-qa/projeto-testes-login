@@ -43,3 +43,13 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+
+## 7. Resultado obtido
+
+O sistema identificou que os campos de e-mail e senha estavam vazios, bloqueou a tentativa de autenticação e apresentou a mensagem: "Preencha todos os campos obrigatórios".
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu ao resultado esperado.

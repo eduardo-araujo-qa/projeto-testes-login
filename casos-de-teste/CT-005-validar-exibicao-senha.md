@@ -37,11 +37,11 @@ O sistema deve apresentar a senha digitada sem o mascaramento por asteristicos.
 
 ## 7. Resultado obtido
 
-No cenário simulado do exercício, o sistema permitiu prosseguir com a tentativa de autenticação, sem apresentar mensagem de validação do formato do e-mail.
+A preencher durante a execução simulada do exercício.
 
 ## 8. Resultado da execução
 
-**Status: REPROVADO (FAIL)**
+**Status: A executar**
 
 O comportamento apresentado não correspondeu ao resultado esperado.
 

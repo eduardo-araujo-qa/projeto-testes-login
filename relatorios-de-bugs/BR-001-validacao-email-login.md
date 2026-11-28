@@ -49,3 +49,15 @@ Não há captura de tela de um aplicativo real. O registro foi elaborado com bas
 **ABERTO (OPEN)**
 
 Aguardando análise e correção no cenário proposto.
+
+## 10. Reteste e encerramento
+
+- **Data do reteste:** A preencher
+- **Caso de teste executado:** CT-001
+- **Resultado do reteste:** APROVADO (PASS)
+- **Resultado esperado:** Atendido.
+- **Resultado obtido:** O sistema identificou o e-mail inválido, bloqueou a tentativa de autenticação e apresentou a mensagem de validação.
+
+**Status final:** FECHADO (CLOSED)
+
+**Justificativa:** A correção foi validada por meio do reteste, apresentando o comportamento esperado.

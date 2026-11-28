@@ -8,11 +8,11 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** REPROVADO (FAIL)
+- **Status:** A EXECUTAR
 
 ## 2. Objetivo
 
-Verificar se o sistema identifica um endereço de e-mail com formato inválido e impede o prosseguimento da tentativa de autenticação.
+Verificar se o sistema apresenta a senha digitada no campo após o usuário clicar no ícone com símbolo de "olho".
 
 ## 3. Pré-condição
 

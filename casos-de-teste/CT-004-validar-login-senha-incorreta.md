@@ -12,7 +12,7 @@
 
 ## 2. Objetivo
 
-Verificar se o sistema permita que um usuário realize a autenticação utilizando um endereço de e-mail válido e uma senha inválida.
+Verificar se o sistema impede a autenticação quando o usuário informa um endereço de e-mail válido e uma senha incorreta.
 
 ## 3. Pré-condições
 
@@ -23,7 +23,7 @@ Verificar se o sistema permita que um usuário realize a autenticação utilizan
 ## 4. Dados de teste
 
 - **E-mail:** eduardo.teste@email.com
-- **Senha:** incorreta
+- **Senha:** SenhaErrada@123
 
 *Dados fictícios utilizados exclusivamente para o exercício.*
 
@@ -38,7 +38,7 @@ Verificar se o sistema permita que um usuário realize a autenticação utilizan
 
 ## 6. Resultado esperado
 
-O sistema deve impedir a autenticação do usuário e exibrir a mensagem de "Senha incorreta!"
+O sistema deve impedir a autenticação do usuário e apresentar a mensagem: 'Senha incorreta!
 
 ## 7. Resultado obtido
 

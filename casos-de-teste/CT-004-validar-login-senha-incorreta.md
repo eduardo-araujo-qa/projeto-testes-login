@@ -47,3 +47,13 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 Status: A EXECUTAR
+
+## 7. Resultado obtido
+
+O sistema identificou que a senha informada estava incorreta, bloqueou a tentativa de autenticação e apresentou a mensagem: "Senha incorreta!".
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu ao resultado esperado.

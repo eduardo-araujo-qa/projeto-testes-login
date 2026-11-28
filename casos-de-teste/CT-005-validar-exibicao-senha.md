@@ -48,3 +48,13 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+
+## 7. Resultado obtido
+
+O sistema apresentou a senha de forma mascarada inicialmente. Ao clicar no ícone de olho, exibiu a senha em texto. Ao clicar novamente no ícone, voltou a apresentar a senha de forma mascarada.
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu ao resultado esperado.

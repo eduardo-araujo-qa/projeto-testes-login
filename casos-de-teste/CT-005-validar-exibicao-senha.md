@@ -20,9 +20,8 @@ A tela de login deve estar disponível no cenário simulado.
 
 ## 4. Dados de teste
 
-- **Campo e-mail:** endereço em formato inválido.
-- **Campo senha:** preenchimento conforme necessário para realizar o cenário.
-
+- **Campo e-mail:** eduardo.teste@email.com
+- **Campo senha:** SenhaForte@123
 ## 5. Passos para execução
 
 1. Acessar a tela de login.

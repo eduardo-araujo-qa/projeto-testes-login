@@ -33,15 +33,15 @@ Verificar se o botão de login fica temporariamente desabilitado e apresenta um 
 
 1. Acessar a tela de login.
 2. Informar um endereço de e-mail com formato válido e previamente cadastrado.
-3. Preencher o campo de senha.
-4. Clicar no botão de entrar.
-5. Verificar se o botão de entrar fica temporariamente desabilitado.
+3. Informar a senha correspondente ao usuário.
+4. Clicar no botão de login.
+5. Verificar se o botão de login fica temporariamente desabilitado.
 6. Verificar se sistema apresenta um indicador de carregamento enquanto o sistema processa a autenticação.
 7. Verificar se o usuário é direcionado para a área principal do aplicativo.
 
 ## 6. Resultado esperado
 
-O sistema deve apresentar a senha inicialmente de forma mascarada. Ao clicar no ícone de olho, deve exibir a senha em texto. Ao clicar novamente, deve ocultá-la.
+Ao preencher os campos de e-mail e senha o sistema deve apresentar o botão de login temporariamente desabilitado, apresentar um indicador de carregamento enquanto autentica o usuário e direcionar o usuário para a área principal do aplicativo.
 
 ## 7. Resultado obtido
 

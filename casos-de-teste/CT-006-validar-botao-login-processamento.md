@@ -1,4 +1,3 @@
-
 # CT-006 — Validar comportamento do botão de login durante o processamento da autenticação.
 
 ## 1. Identificação

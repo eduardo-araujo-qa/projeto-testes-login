@@ -37,8 +37,7 @@ Verificar se o botão de login fica temporariamente desabilitado e apresenta um 
 4. Clicar no botão de entrar.
 5. Verificar se o botão de entrar fica temporariamente desabilitado.
 6. Verificar se sistema apresenta um indicador de carregamento enquanto o sistema processa a autenticação.
-7. Clicar novamente no ícone de olho.
-8. Verificar se a senha volta a ficar mascarada.
+7. Verificar se o usuário é direcionado para a área principal do aplicativo.
 
 ## 6. Resultado esperado
 

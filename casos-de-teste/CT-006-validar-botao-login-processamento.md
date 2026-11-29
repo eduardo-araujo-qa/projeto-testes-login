@@ -35,12 +35,16 @@ Verificar se o botão de login fica temporariamente desabilitado e apresenta um 
 3. Informar a senha correspondente ao usuário.
 4. Clicar no botão de login.
 5. Verificar se o botão de login fica temporariamente desabilitado.
-6. Verificar se sistema apresenta um indicador de carregamento enquanto o sistema processa a autenticação.
-7. Verificar se o usuário é direcionado para a área principal do aplicativo.
+6. Verificar se o sistema apresenta um indicador de carregamento enquanto processa a autenticação.
+7. Verificar se, após a autenticação bem-sucedida, o usuário é direcionado para a área principal do aplicativo.
 
 ## 6. Resultado esperado
 
-Ao preencher os campos de e-mail e senha o sistema deve apresentar o botão de login temporariamente desabilitado, apresentar um indicador de carregamento enquanto autentica o usuário e direciona-o para a área principal do aplicativo.
+Após clicar no botão de login:
+
+- O botão deve ficar temporariamente desabilitado durante o processamento.
+- O sistema deve apresentar um indicador de carregamento enquanto realiza a autenticação.
+- Após a autenticação bem-sucedida, o usuário deve ser direcionado para a área principal do aplicativo.
 
 ## 7. Resultado obtido
 

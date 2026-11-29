@@ -19,6 +19,8 @@ Verificar se o botão de login fica temporariamente desabilitado e apresenta um 
 
 - A tela de login deve estar disponível no cenário simulado.
 - O campo de senha deve estar disponível para preenchimento.
+- Deve existir um usuário previamente cadastrado.
+- O usuário deve possuir credenciais válidas.
 
 ## 4. Dados de teste
 
@@ -30,11 +32,11 @@ Verificar se o botão de login fica temporariamente desabilitado e apresenta um 
 ## 5. Passos para execução
 
 1. Acessar a tela de login.
-2. Informar um endereço de e-mail com formato válido.
+2. Informar um endereço de e-mail com formato válido e previamente cadastrado.
 3. Preencher o campo de senha.
-4. Verificar se a senha está apresentada de forma mascarada.
-5. Clicar no ícone de olho.
-6. Verificar se a senha é apresentada sem mascaramento.
+4. Clicar no botão de entrar.
+5. Verificar se o botão de entrar fica temporariamente desabilitado.
+6. Verificar se sistema apresenta um indicador de carregamento enquanto o sistema processa a autenticação.
 7. Clicar novamente no ícone de olho.
 8. Verificar se a senha volta a ficar mascarada.
 

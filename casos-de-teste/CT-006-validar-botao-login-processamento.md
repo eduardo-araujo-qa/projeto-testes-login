@@ -41,7 +41,7 @@ Verificar se o botão de login fica temporariamente desabilitado e apresenta um 
 
 ## 6. Resultado esperado
 
-Ao preencher os campos de e-mail e senha o sistema deve apresentar o botão de login temporariamente desabilitado, apresentar um indicador de carregamento enquanto autentica o usuário e direcionar o usuário para a área principal do aplicativo.
+Ao preencher os campos de e-mail e senha o sistema deve apresentar o botão de login temporariamente desabilitado, apresentar um indicador de carregamento enquanto autentica o usuário e direciona-o para a área principal do aplicativo.
 
 ## 7. Resultado obtido
 
@@ -50,13 +50,3 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
-
-## 7. Resultado obtido
-
-O sistema apresentou a senha de forma mascarada inicialmente. Ao clicar no ícone de olho, exibiu a senha em texto. Ao clicar novamente no ícone, voltou a apresentar a senha de forma mascarada.
-
-## 8. Resultado da execução
-
-**Status: APROVADO (PASS)**
-
-O comportamento apresentado correspondeu ao resultado esperado.

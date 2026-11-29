@@ -53,3 +53,13 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+
+## 7. Resultado obtido
+
+O sistema desabilitou temporariamente o botão de login durante o processamento, evitando novos cliques. Também apresentou o indicador de carregamento enquanto realizava a autenticação e, após a conclusão, direcionou o usuário para a área principal do aplicativo.
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu aos resultados esperados.

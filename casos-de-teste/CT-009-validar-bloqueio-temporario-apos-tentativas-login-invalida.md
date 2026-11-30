@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status:** EXECUTADO — PASS
 
 ## 2. Objetivo
 
@@ -75,7 +75,7 @@ O sistema deve permitir a autenticação, direcionar o usuário para a área pri
 
 **Resultado obtido:**
 
-Após duas tentativas consecutivas com senha incorreta, o usuário informou a senha correta na terceira tentativa. O sistema permitiu a autenticação e direcionou o usuário para a área principal.
+Após duas tentativas consecutivas com senha incorreta, o usuário informou a senha correta na terceira tentativa. O sistema permitiu a autenticação, direcionou o usuário para a área principal e reiniciou o contador de tentativas incorretas.
 
 **Status:** APROVADO (PASS)
 
@@ -126,8 +126,21 @@ Após o término do bloqueio temporário de cinco minutos, o usuário informou o
 
 ## 6. Resultado geral
 
-O comportamento apresentado nos 4 cenários correspondeu aos resultados esperados.
+Os quatro cenários avaliados apresentaram comportamentos correspondentes aos resultados esperados.
+
+**Resumo da execução:**
+
+| Cenário | Descrição | Resultado |
+|---|---|---|
+| CT-009.1 | Bloqueio após três tentativas incorretas | PASS |
+| CT-009.2 | Login permitido após duas tentativas incorretas e uma correta | PASS |
+| CT-009.3 | Bloqueio mantido durante os cinco minutos | PASS |
+| CT-009.4 | Login permitido após o término do bloqueio | PASS |
 
 **Histórico de execução:**
-- Execução final: PASS
+- Cenários aprovados: 4
+- Cenários reprovados: 0
+- Bugs registrados: 0
+- Resultado final: PASS
 
+**Observação:** Todos os resultados apresentados neste documento são provenientes de uma simulação realizada como exercício prático de estudo de QA, e não de testes executados em um aplicativo real.

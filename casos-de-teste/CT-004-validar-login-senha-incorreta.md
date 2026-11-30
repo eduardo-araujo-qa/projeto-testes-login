@@ -38,15 +38,7 @@ Verificar se o sistema impede a autenticação quando o usuário informa um ende
 
 ## 6. Resultado esperado
 
-O sistema deve impedir a autenticação do usuário e apresentar a mensagem: 'Senha incorreta!
-
-## 7. Resultado obtido
-
-A preencher durante a execução simulada do exercício.
-
-## 8. Resultado da execução
-
-Status: A EXECUTAR
+O sistema deve impedir a autenticação do usuário e apresentar a mensagem: "Senha incorreta!".
 
 ## 7. Resultado obtido
 
@@ -56,4 +48,17 @@ O sistema identificou que a senha informada estava incorreta, bloqueou a tentati
 
 **Status: APROVADO (PASS)**
 
-O comportamento apresentado correspondeu ao resultado esperado.
+O comportamento apresentado correspondeu ao resultado esperado, impedindo o acesso ao aplicativo com uma senha inválida.
+
+## 9. Reteste após correção (quando aplicável)
+
+Não aplicável. O teste foi aprovado na execução inicial e não houve necessidade de abertura de bug ou reteste.
+
+## 10. Conclusão
+
+O caso de teste foi aprovado na execução inicial, confirmando que o sistema impede a autenticação de usuários que informam uma senha incorreta.
+
+**Histórico de execução:**
+
+- Execução inicial: PASS
+- Reteste após correção: Não aplicável

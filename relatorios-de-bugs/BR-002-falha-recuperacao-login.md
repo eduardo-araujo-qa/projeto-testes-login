@@ -60,7 +60,7 @@ O defeito compromete uma funcionalidade importante do aplicativo, impedindo que 
 ## 8. Evidências
 
 - Evidência EVD-008-01: o botão de login permanece desabilitado após o fechamento da mensagem de erro e o restabelecimento da conexão com a internet.
-- Evidência EVD-008-02: o indicador de carregamento permaneceu ativo após a reconexão.
+- Evidência EVD-008-02: O indicador de carregamento permaneceu ativo após o restabelecimento da conexão.
 
 Observação: Não há captura de tela de um aplicativo real. O registro foi elaborado com base no exercício prático simulado.
 

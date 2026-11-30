@@ -8,7 +8,7 @@
 - **Tipo:** Bug funcional
 - **Severidade:** Alta
 - **Prioridade:** Alta
-- **Status inicial:** OPEN
+- **Status inicial:** CLOSED
 - **Caso de teste relacionado:** CT-010.1
 - **Origem:** Exercício prático de estudo de QA
 

@@ -9,7 +9,7 @@
 - **Abordagem:** Teste manual
 - **Plataformas:** Android e iOS
 - **Origem:** Exercício prático de estudo de QA
-- **Status final:** EXECUTADO — PASS APÓS RETESTE
+- **Status final:** APROVADO (PASS após reteste)
 
 ## 2. Objetivo
 
@@ -66,6 +66,8 @@ Após a correção simulada, o usuário realizou logout e retornou à tela de lo
 
 **Status final do cenário:** PASS APÓS RETESTE.
 
+**Observação:** Este cenário considera especificamente o botão voltar do sistema operacional Android. O comportamento não deve ser considerado validado no iOS por meio deste cenário.
+
 ### CT-010.2 — Validar encerramento da sessão após fechar e abrir novamente o aplicativo
 
 **Passos para execução:**
@@ -115,9 +117,19 @@ Após realizar logout, o aplicativo retornou à tela de login, mantendo o endere
 
 **Observação:** Resultado baseado em cenário simulado.
 
-## 6. Resultado geral
+## 7. Resultado obtido
 
-Os três cenários foram avaliados. O CT-010.1 apresentou uma falha na execução inicial, que foi registrada no bug report BR-003. Após a correção simulada, o reteste foi aprovado.
+Os três cenários apresentaram os seguintes resultados:
+
+- **CT-010.1:** Na execução inicial, o usuário conseguiu retornar à área autenticada após o logout utilizando o botão voltar do Android. Após a correção simulada, o reteste confirmou que o acesso permaneceu bloqueado.
+- **CT-010.2:** Após fechar e abrir novamente o aplicativo, o sistema apresentou a tela de login, mantendo a sessão encerrada.
+- **CT-010.3:** Após o logout, o campo de e-mail permaneceu preenchido e o campo de senha ficou vazio.
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS após reteste)**
+
+Dois cenários foram aprovados na execução inicial. O cenário CT-010.1 apresentou FAIL inicialmente, sendo posteriormente aprovado após a correção simulada.
 
 **Resumo da execução:**
 
@@ -127,20 +139,37 @@ Os três cenários foram avaliados. O CT-010.1 apresentou uma falha na execuçã
 | CT-010.2 | PASS | Não aplicável | PASS |
 | CT-010.3 | PASS | Não aplicável | PASS |
 
-**Histórico de execução:**
-
 - Cenários avaliados: 3
 - Cenários aprovados inicialmente: 2
 - Cenários reprovados inicialmente: 1
 - Bugs registrados: 1 (BR-003)
-- Bugs encerrados após reteste: 1
-- Resultado final: PASS APÓS RETESTE
 
-## 7. Observações finais
+## 9. Reteste após correção
 
-- O defeito BR-003 foi identificado durante a execução simulada do CT-010.1.
-- O resultado inicial FAIL foi preservado para manter a rastreabilidade.
-- A correção e o reteste foram simulados para fins de aprendizado.
-- O reteste apresentou resultado PASS, permitindo o encerramento simulado do bug BR-003.
+**Cenário retestado:** CT-010.1
 
-**Nota:** Este documento faz parte de um exercício prático de estudo de QA. Os resultados apresentados não representam testes executados em um aplicativo real.
+**Bug relacionado:** BR-003.
+
+**Resultado do reteste: APROVADO (PASS)**
+
+Após a correção simulada, o usuário realizou logout e retornou à tela de login. Ao pressionar o botão voltar do Android, permaneceu na tela de login, sem conseguir acessar a área autenticada.
+
+O comportamento apresentado correspondeu ao resultado esperado, confirmando que o acesso à área autenticada foi bloqueado após o encerramento da sessão.
+
+## 10. Conclusão
+
+O caso de teste foi aprovado após a correção simulada do defeito identificado no cenário CT-010.1.
+
+Os cenários CT-010.2 e CT-010.3 foram aprovados na execução inicial, confirmando que o aplicativo mantém a sessão encerrada após ser fechado e reaberto e apresenta corretamente os campos de e-mail e senha após o logout.
+
+O reteste do CT-010.1 também foi aprovado, confirmando que o usuário não consegue retornar à área autenticada utilizando o botão voltar do Android após realizar logout.
+
+**Histórico de execução:**
+
+- Cenários avaliados: 3
+- Execução inicial: 2 PASS e 1 FAIL
+- Bug relacionado: BR-003
+- Reteste após correção: PASS
+- Resultado final: APROVADO (PASS após reteste)
+
+**Observação:** Este documento faz parte de um exercício prático de estudo de QA. Os resultados apresentados não representam testes executados em um aplicativo real.

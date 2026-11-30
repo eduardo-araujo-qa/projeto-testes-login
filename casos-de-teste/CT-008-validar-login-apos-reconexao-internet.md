@@ -55,3 +55,15 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+
+## 7. Resultado obtido
+
+No cenário simulado do exercício, após o restabelecimento da conexão com a internet, o sistema não permitiu uma nova tentativa de autenticação.
+
+O botão de login permaneceu desabilitado e o indicador de carregamento continuou sendo exibido. Para conseguir realizar o login, o usuário precisou fechar e abrir novamente o aplicativo.
+
+## 8. Resultado da execução
+
+**Status: REPROVADO (FAIL)**
+
+O comportamento apresentado não correspondeu ao resultado esperado, pois o aplicativo não permitiu uma nova tentativa de autenticação após o restabelecimento da conexão, exigindo que o usuário reiniciasse o aplicativo.

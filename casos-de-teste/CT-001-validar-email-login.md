@@ -53,7 +53,9 @@ O comportamento apresentado não correspondeu ao resultado esperado.
 
 O sistema identificou o e-mail inválido, bloqueou a tentativa de autenticação e apresentou a mensagem de validação.
 
-**10. Conclusão:** A correção foi validada por meio do reteste, apresentando o comportamento esperado.
+## 10. Conclusão
+
+A correção foi validada por meio do reteste, apresentando o comportamento esperado.
 
 **Histórico de execução:**
 - Execução inicial: FAIL

@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status final:** APROVADO (PASS)
 
 ## 2. Objetivo
 
@@ -48,14 +48,6 @@ Após clicar no botão de login:
 
 ## 7. Resultado obtido
 
-A preencher durante a execução simulada do exercício.
-
-## 8. Resultado da execução
-
-**Status: A EXECUTAR**
-
-## 7. Resultado obtido
-
 O sistema desabilitou temporariamente o botão de login durante o processamento, evitando novos cliques. Também apresentou o indicador de carregamento enquanto realizava a autenticação e, após a conclusão, direcionou o usuário para a área principal do aplicativo.
 
 ## 8. Resultado da execução
@@ -63,3 +55,16 @@ O sistema desabilitou temporariamente o botão de login durante o processamento,
 **Status: APROVADO (PASS)**
 
 O comportamento apresentado correspondeu aos resultados esperados.
+
+## 9. Reteste após correção (quando aplicável)
+
+Não aplicável. O teste foi aprovado na execução inicial e não houve necessidade de abertura de bug ou reteste.
+
+## 10. Conclusão
+
+O caso de teste foi aprovado na execução inicial, confirmando que o sistema controla corretamente o botão de login durante o processamento da autenticação e apresenta o indicador de carregamento até a conclusão da operação.
+
+**Histórico de execução:**
+
+- Execução inicial: PASS
+- Reteste após correção: Não aplicável

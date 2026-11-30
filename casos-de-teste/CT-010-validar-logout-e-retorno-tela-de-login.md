@@ -52,7 +52,15 @@ O sistema deve encerrar a sessão do usuário e redirecioná-lo para a tela de l
 
 **Resultado obtido:**
 
-A EXECUTAR.
+Após realizar logout e retornar à tela de login, o usuário pressionou o botão voltar do Android e conseguiu acessar novamente a área principal do aplicativo, sem informar suas credenciais.
+
+Status: REPROVADO (FAIL)
+
+Evidência sugerida:
+- Gravação de tela mostrando o logout.
+- Retorno à tela de login.
+- Pressionamento do botão voltar.
+- Acesso indevido à área autenticada.
 
 **Status:** PENDENTE.
 

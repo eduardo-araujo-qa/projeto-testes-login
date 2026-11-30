@@ -45,7 +45,7 @@ No cenário simulado do exercício, o sistema permitiu prosseguir com a tentativ
 
 O comportamento apresentado não correspondeu ao resultado esperado.
 
-## 9. Reteste
+## 9. Reteste após correção (quando aplicável)
 
 **Resultado do reteste:** PASS
 

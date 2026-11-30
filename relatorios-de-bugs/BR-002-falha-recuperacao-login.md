@@ -69,3 +69,18 @@ Observação: Não há captura de tela de um aplicativo real. O registro foi ela
 **ABERTO (OPEN)**
 
 Aguardando análise e correção no cenário proposto.
+
+## 10. Reteste e encerramento
+
+- **Data do reteste:** A preencher
+- **Caso de teste executado:** CT-008
+- **Resultado do reteste:** APROVADO (PASS)
+- **Resultado esperado:** Atendido.
+- **Resultado obtido:** A correção simulada foi validada com sucesso. O comportamento esperado foi restabelecido.
+
+**Status final:** FECHADO (CLOSED)
+
+**Justificativa:** Após o restabelecimento da conexão com a internet e o fechamento da mensagem de erro, o botão de login voltou a ficar habilitado, permitindo uma nova tentativa de autenticação.
+
+O indicador de carregamento desapareceu e o usuário foi direcionado para a área principal do aplicativo, sem exigir que o aplicativo fosse reiniciado.
+

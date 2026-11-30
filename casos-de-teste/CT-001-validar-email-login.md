@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** APROVADO (PASS após reteste)
+- **Status final:** APROVADO (PASS após reteste)
 
 ## 2. Objetivo
 
@@ -43,20 +43,25 @@ No cenário simulado do exercício, o sistema permitiu prosseguir com a tentativ
 
 **Status: REPROVADO (FAIL)**
 
-O comportamento apresentado não correspondeu ao resultado esperado.
+O comportamento apresentado não correspondeu ao resultado esperado, pois o sistema permitiu prosseguir com a tentativa de autenticação utilizando um endereço de e-mail em formato inválido.
 
 ## 9. Reteste após correção (quando aplicável)
 
-**Resultado do reteste:** PASS
-
 **Resultado obtido no reteste:**
 
-O sistema identificou o e-mail inválido, bloqueou a tentativa de autenticação e apresentou a mensagem de validação.
+O sistema identificou o e-mail inválido, bloqueou a tentativa de autenticação e apresentou a mensagem de validação esperada.
+
+**Status do reteste: APROVADO (PASS)**
+
+O comportamento apresentado no reteste correspondeu ao resultado esperado.
 
 ## 10. Conclusão
 
-A correção foi validada por meio do reteste, apresentando o comportamento esperado.
+A correção simulada foi validada com sucesso por meio do reteste. O sistema passou a identificar endereços de e-mail em formato inválido e impedir a tentativa de autenticação.
 
 **Histórico de execução:**
+
 - Execução inicial: FAIL
+- Bug relacionado: BR-001
 - Reteste após correção: PASS
+- Resultado final: PASS após reteste

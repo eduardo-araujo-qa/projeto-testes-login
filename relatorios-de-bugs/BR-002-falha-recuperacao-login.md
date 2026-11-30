@@ -3,7 +3,7 @@
 ## 1. Identificação do defeito
 
 - **ID:** BR-002
-- **Título:** Sistema não permite uma nova tentativa de autenticação, após restabelecimento da conexão. 
+- **Título:** Falha na validação do login após a reconexão com a internet 
 - **Módulo:** Autenticação
 - **Caso de teste relacionado:** CT-008
 - **Ambiente:** Aplicativo mobile — cenário simulado
@@ -19,7 +19,7 @@ Durante a execução simulada do CT-008, foi identificado que o sistema não per
 
 O botão de login permaneceu desabilitado e o indicador de carregamento continuou sendo exibido. Para conseguir realizar o login, o usuário precisou fechar e abrir novamente o aplicativo.
 
-## 3. Pré-condição
+## 3. Pré-condições
 
 - O aplicativo deve estar aberto na tela de login.
 - Deve existir um usuário previamente cadastrado.
@@ -35,7 +35,7 @@ O botão de login permaneceu desabilitado e o indicador de carregamento continuo
 5. Observar a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
 6. Restabelecer a conexão com a internet.
 7. Fechar a mensagem de falha na conexão.
-8. Tentar clicar novamente no botão de login
+8. Tentar clicar novamente no botão de login.
 9. Observar que o botão de login permanece desabilitado.
 10. Observar que o indicador de carregamento continua sendo exibido.
 

@@ -45,7 +45,7 @@ No cenário simulado do exercício, o sistema permitiu prosseguir com a tentativ
 
 O comportamento apresentado não correspondeu ao resultado esperado.
 
-## 9. Reteste — CT-001
+## 9. Reteste
 
 **Resultado do reteste:** PASS
 

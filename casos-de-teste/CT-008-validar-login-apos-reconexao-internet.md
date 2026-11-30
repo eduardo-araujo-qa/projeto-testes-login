@@ -67,3 +67,19 @@ O botão de login permaneceu desabilitado e o indicador de carregamento continuo
 **Status: REPROVADO (FAIL)**
 
 O comportamento apresentado não correspondeu ao resultado esperado, pois o aplicativo não permitiu uma nova tentativa de autenticação após o restabelecimento da conexão, exigindo que o usuário reiniciasse o aplicativo.
+
+## Reteste — CT-008
+
+**Resultado do reteste:** PASS
+
+**Resultado obtido no reteste:**
+
+Após o restabelecimento da conexão com a internet e o fechamento da mensagem de erro, o botão de login voltou a ficar habilitado, permitindo uma nova tentativa de autenticação.
+
+O indicador de carregamento desapareceu e o usuário foi direcionado para a área principal do aplicativo, sem exigir que o aplicativo fosse reiniciado.
+
+**Conclusão:** A correção simulada foi validada com sucesso. O comportamento esperado foi restabelecido.
+
+**Histórico de execução:**
+- Execução inicial: FAIL
+- Reteste após correção: PASS

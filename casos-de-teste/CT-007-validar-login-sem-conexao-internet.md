@@ -19,6 +19,7 @@ Verificar o comportamento do sistema ao ficar sem acesso a internet durante o pr
 - A tela de login deve estar disponível no cenário simulado.
 - Deve existir um usuário previamente cadastrado.
 - O usuário deve possuir credenciais válidas.
+- O dispositivo deve estar conectado à internet antes do início do teste.
 
 ## 4. Dados de teste
 
@@ -29,25 +30,30 @@ Verificar o comportamento do sistema ao ficar sem acesso a internet durante o pr
 
 ## 5. Passos para execução
 
+## 5. Passos para execução
+
 1. Acessar a tela de login.
 2. Informar um endereço de e-mail válido e previamente cadastrado.
 3. Informar a senha correspondente ao usuário.
-4. Simular falha de conexão com a internet, desabilitando o acesso a internet.
+4. Simular uma falha de conexão com a internet, desabilitando o acesso à rede.
 5. Clicar no botão de login.
-6. Verificar se o sistema permite a autenticação.
-7. Verificar se o sistema exibe a mensagem de, "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente.".
-8. Restabelecer o acesso a internet.
+6. Verificar se o sistema impede a autenticação enquanto estiver sem conexão.
+7. Verificar se o sistema exibe a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
+8. Restabelecer o acesso à internet.
 9. Clicar novamente no botão de login.
 10. Verificar se o usuário é direcionado para a área principal do aplicativo.
 
 ## 6. Resultado esperado
 
-Quando o sistema estiver sem de acesso sem internet o sistema deve:
-1. Impedir a autenticação do usuário.
-2. Exibir mensagem de. "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente.".
-Após a restabelecimento de acesso a internet o sistema deve:
-1. Autenticar do usuário.
-2. Direcionar para a área principal do aplicativo.
+**Durante a ausência de conexão com a internet:**
+
+1. O sistema deve impedir a autenticação do usuário.
+2. Deve exibir a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
+
+**Após o restabelecimento da conexão:**
+
+1. O sistema deve permitir a autenticação com as credenciais válidas.
+2. O usuário deve ser direcionado para a área principal do aplicativo.
 
 ## 7. Resultado obtido
 

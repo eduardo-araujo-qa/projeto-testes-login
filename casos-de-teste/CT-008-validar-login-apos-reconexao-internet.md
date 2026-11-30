@@ -68,7 +68,7 @@ O botão de login permaneceu desabilitado e o indicador de carregamento continuo
 
 O comportamento apresentado não correspondeu ao resultado esperado, pois o aplicativo não permitiu uma nova tentativa de autenticação após o restabelecimento da conexão, exigindo que o usuário reiniciasse o aplicativo.
 
-## Reteste — CT-008
+## 9. Reteste — CT-008
 
 **Resultado do reteste:** PASS
 

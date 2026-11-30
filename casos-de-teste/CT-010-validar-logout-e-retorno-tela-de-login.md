@@ -7,9 +7,9 @@
 - **Módulo:** Autenticação
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
-- **Plataforma:** Android e iOS
+- **Plataformas:** Android e iOS
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status final:** EXECUTADO — PASS APÓS RETESTE
 
 ## 2. Objetivo
 
@@ -50,19 +50,21 @@ Verificar se o sistema encerra corretamente a sessão do usuário após a utiliz
 
 O sistema deve encerrar a sessão do usuário e redirecioná-lo para a tela de login. Ao pressionar o botão voltar do dispositivo, o usuário não deve conseguir acessar novamente a área autenticada sem informar suas credenciais.
 
-**Resultado obtido:**
+**Resultado obtido — Execução inicial:**
 
 Após realizar logout e retornar à tela de login, o usuário pressionou o botão voltar do Android e conseguiu acessar novamente a área principal do aplicativo, sem informar suas credenciais.
 
-Status: REPROVADO (FAIL)
+**Status inicial:** REPROVADO (FAIL)
 
-Evidência sugerida:
-- Gravação de tela mostrando o logout.
-- Retorno à tela de login.
-- Pressionamento do botão voltar.
-- Acesso indevido à área autenticada.
+**Bug relacionado:** BR-003.
 
-**Status:** PENDENTE.
+**Reteste após correção simulada:**
+
+Após a correção simulada, o usuário realizou logout e retornou à tela de login. Ao pressionar o botão voltar do Android, permaneceu na tela de login, sem conseguir acessar a área autenticada.
+
+**Status do reteste:** APROVADO (PASS)
+
+**Status final do cenário:** PASS APÓS RETESTE.
 
 ### CT-010.2 — Validar encerramento da sessão após fechar e abrir novamente o aplicativo
 
@@ -83,9 +85,11 @@ O sistema deve manter a sessão encerrada após o fechamento e a reabertura do a
 
 **Resultado obtido:**
 
-A EXECUTAR.
+Após realizar logout, fechar completamente e abrir novamente o aplicativo, o sistema apresentou a tela de login. O usuário precisaria informar novamente suas credenciais para acessar a área principal.
 
-**Status:** PENDENTE.
+**Status:** APROVADO (PASS)
+
+**Observação:** Resultado baseado em cenário simulado.
 
 ### CT-010.3 — Validar os campos da tela de login após logout
 
@@ -105,26 +109,38 @@ Após o logout, o sistema deve apresentar a tela de login. O campo de e-mail pod
 
 **Resultado obtido:**
 
-A EXECUTAR.
+Após realizar logout, o aplicativo retornou à tela de login, mantendo o endereço de e-mail preenchido e apresentando o campo de senha vazio.
 
-**Status:** PENDENTE.
+**Status:** APROVADO (PASS)
+
+**Observação:** Resultado baseado em cenário simulado.
 
 ## 6. Resultado geral
 
-O resultado geral será atualizado após a execução dos três cenários.
+Os três cenários foram avaliados. O CT-010.1 apresentou uma falha na execução inicial, que foi registrada no bug report BR-003. Após a correção simulada, o reteste foi aprovado.
 
 **Resumo da execução:**
 
-| Cenário | Descrição | Resultado |
-|---|---|---|
-| CT-010.1 | Encerramento da sessão e botão voltar | PENDENTE |
-| CT-010.2 | Encerramento da sessão após reabrir o aplicativo | PENDENTE |
-| CT-010.3 | Validação dos campos após logout | PENDENTE |
+| Cenário | Execução inicial | Reteste | Resultado final |
+|---|---|---|---|
+| CT-010.1 | FAIL | PASS | PASS |
+| CT-010.2 | PASS | Não aplicável | PASS |
+| CT-010.3 | PASS | Não aplicável | PASS |
 
 **Histórico de execução:**
-- Cenários aprovados: 0
-- Cenários reprovados: 0
-- Bugs registrados: 0
-- Resultado final: A EXECUTAR
 
-**Observação:** Este documento faz parte de um exercício prático de estudo de QA. Os resultados deverão ser preenchidos após a simulação da execução dos cenários.
+- Cenários avaliados: 3
+- Cenários aprovados inicialmente: 2
+- Cenários reprovados inicialmente: 1
+- Bugs registrados: 1 (BR-003)
+- Bugs encerrados após reteste: 1
+- Resultado final: PASS APÓS RETESTE
+
+## 7. Observações finais
+
+- O defeito BR-003 foi identificado durante a execução simulada do CT-010.1.
+- O resultado inicial FAIL foi preservado para manter a rastreabilidade.
+- A correção e o reteste foram simulados para fins de aprendizado.
+- O reteste apresentou resultado PASS, permitindo o encerramento simulado do bug BR-003.
+
+**Nota:** Este documento faz parte de um exercício prático de estudo de QA. Os resultados apresentados não representam testes executados em um aplicativo real.

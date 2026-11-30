@@ -43,22 +43,6 @@ O sistema deve apresentar a senha inicialmente de forma mascarada. Ao clicar no 
 
 ## 7. Resultado obtido — Execução inicial
 
-A preencher durante a execução simulada do exercício.
-                  |
-                  v
-O sistema apresentou a senha de forma mascarada inicialmente. Ao clicar no ícone de olho, exibiu a senha em texto. Ao clicar novamente no ícone, voltou a apresentar a senha de forma mascarada.
-
-## 8. Resultado da execução
-
-**Status: A EXECUTAR**
-          |
-          v
-**Status: APROVADO (PASS)**
-
-O comportamento apresentado correspondeu ao resultado esperado.
-
-## 7. Resultado obtido
-
 O sistema apresentou a senha de forma mascarada inicialmente. Ao clicar no ícone de olho, exibiu a senha em texto. Ao clicar novamente no ícone, voltou a apresentar a senha de forma mascarada.
 
 ## 8. Resultado da execução
@@ -66,3 +50,7 @@ O sistema apresentou a senha de forma mascarada inicialmente. Ao clicar no ícon
 **Status: APROVADO (PASS)**
 
 O comportamento apresentado correspondeu ao resultado esperado.
+
+## 9. Reteste após correção (quando aplicável)
+
+Não aplicável. O teste foi aprovado na execução inicial e não houve necessidade de abertura de bug ou reteste.

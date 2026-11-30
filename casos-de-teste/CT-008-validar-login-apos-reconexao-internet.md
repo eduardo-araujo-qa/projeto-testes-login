@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status final:** APROVADO (PASS após reteste)
 
 ## 2. Objetivo
 
@@ -50,15 +50,7 @@ Após o restabelecimento da conexão com a internet:
 
 ## 7. Resultado obtido
 
-A preencher durante a execução simulada do exercício.
-
-## 8. Resultado da execução
-
-**Status: A EXECUTAR**
-
-## 7. Resultado obtido
-
-No cenário simulado do exercício, após o restabelecimento da conexão com a internet, o sistema não permitiu uma nova tentativa de autenticação.
+Durante a execução inicial, após o restabelecimento da conexão com a internet, o sistema não permitiu uma nova tentativa de autenticação.
 
 O botão de login permaneceu desabilitado e o indicador de carregamento continuou sendo exibido. Para conseguir realizar o login, o usuário precisou fechar e abrir novamente o aplicativo.
 
@@ -68,9 +60,11 @@ O botão de login permaneceu desabilitado e o indicador de carregamento continuo
 
 O comportamento apresentado não correspondeu ao resultado esperado, pois o aplicativo não permitiu uma nova tentativa de autenticação após o restabelecimento da conexão, exigindo que o usuário reiniciasse o aplicativo.
 
-## 9. Reteste — CT-008
+**Bug relacionado:** BR-002.
 
-**Resultado do reteste:** PASS
+## 9. Reteste após correção
+
+**Resultado do reteste: APROVADO (PASS)**
 
 **Resultado obtido no reteste:**
 
@@ -78,8 +72,17 @@ Após o restabelecimento da conexão com a internet e o fechamento da mensagem d
 
 O indicador de carregamento desapareceu e o usuário foi direcionado para a área principal do aplicativo, sem exigir que o aplicativo fosse reiniciado.
 
-**10. Conclusão:** A correção simulada foi validada com sucesso. O comportamento esperado foi restabelecido.
+O comportamento apresentado correspondeu ao resultado esperado, validando a correção simulada do defeito registrado no BR-002.
+
+## 10. Conclusão
+
+O caso de teste foi reprovado na execução inicial devido à impossibilidade de realizar uma nova tentativa de autenticação após o restabelecimento da conexão com a internet.
+
+Após a correção simulada, o reteste foi aprovado, confirmando que o aplicativo voltou a permitir a autenticação sem exigir que fosse reiniciado.
 
 **Histórico de execução:**
+
 - Execução inicial: FAIL
+- Bug relacionado: BR-002
 - Reteste após correção: PASS
+- Resultado final: APROVADO (PASS após reteste)

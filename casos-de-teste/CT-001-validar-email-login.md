@@ -44,3 +44,17 @@ No cenário simulado do exercício, o sistema permitiu prosseguir com a tentativ
 **Status: REPROVADO (FAIL)**
 
 O comportamento apresentado não correspondeu ao resultado esperado.
+
+## 9. Reteste — CT-001
+
+**Resultado do reteste:** PASS
+
+**Resultado obtido no reteste:**
+
+O sistema identificou o e-mail inválido, bloqueou a tentativa de autenticação e apresentou a mensagem de validação.
+
+**10. Conclusão:** A correção foi validada por meio do reteste, apresentando o comportamento esperado.
+
+**Histórico de execução:**
+- Execução inicial: FAIL
+- Reteste após correção: PASS

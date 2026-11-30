@@ -54,7 +54,7 @@ Após a correção simulada e a aprovação no reteste do CT-001, o defeito foi 
 
 ## 10. Reteste e encerramento
 
-- **Data do reteste:** A preencher
+- **Data do reteste:** 28/11/2026
 - **Caso de teste executado:** CT-001
 - **Resultado do reteste:** APROVADO (PASS)
 - **Resultado esperado:** Atendido.

@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status final:** A EXECUTAR
 
 ## 2. Objetivo
 

@@ -16,7 +16,7 @@ Durante a execução simulada do CT-001, foi identificado que o sistema permite 
 
 O sistema também não apresenta uma mensagem de validação para orientar o usuário.
 
-## 3. Pré-condição
+## 3. Pré-condições
 
 A tela de login deve estar disponível no cenário simulado.
 

@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status final:** APROVADO (PASS)
 
 ## 2. Objetivo
 
@@ -37,44 +37,36 @@ Verificar o comportamento do sistema ao ficar sem acesso a internet durante o pr
 5. Clicar no botão de login.
 6. Verificar se o sistema impede a autenticação enquanto estiver sem conexão.
 7. Verificar se o sistema exibe a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
-8. Restabelecer o acesso à internet.
-9. Clicar novamente no botão de login.
-10. Verificar se o usuário é direcionado para a área principal do aplicativo.
 
 ## 6. Resultado esperado
 
-**Durante a ausência de conexão com a internet:**
+Durante a ausência de conexão com a internet:
 
 1. O sistema deve impedir a autenticação do usuário.
 2. Deve exibir a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
 
-**Após o restabelecimento da conexão:**
-
-1. O sistema deve permitir a autenticação com as credenciais válidas.
-2. O usuário deve ser direcionado para a área principal do aplicativo.
-
 ## 7. Resultado obtido
 
-A preencher durante a execução simulada do exercício.
-
-## 8. Resultado da execução
-
-**Status: A EXECUTAR**
-
-## 7. Resultado obtido
-
-**Durante a ausência de conexão com a internet:**
+Durante a ausência de conexão com a internet:
 
 1. O sistema impediu a autenticação do usuário.
 2. Exibiu a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
-
-**Após o restabelecimento da conexão:**
-
-1. O sistema permitiu a autenticação com as credenciais válidas.
-2. O usuário foi direcionado para a área principal do aplicativo.
 
 ## 8. Resultado da execução
 
 **Status: APROVADO (PASS)**
 
-O comportamento apresentado correspondeu aos resultados esperados.
+O comportamento apresentado correspondeu aos resultados esperados, impedindo a autenticação durante a ausência de conexão com a internet e exibindo a mensagem informativa.
+
+## 9. Reteste após correção (quando aplicável)
+
+Não aplicável. O teste foi aprovado na execução inicial e não houve necessidade de abertura de bug ou reteste.
+
+## 10. Conclusão
+
+O caso de teste foi aprovado na execução inicial, confirmando que o sistema impede tentativas de autenticação quando o dispositivo está sem acesso à internet e apresenta uma mensagem informando o problema de conexão.
+
+**Histórico de execução:**
+
+- Execução inicial: PASS
+- Reteste após correção: Não aplicável

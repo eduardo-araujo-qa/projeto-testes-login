@@ -12,12 +12,14 @@
 
 ## 2. Objetivo
 
-Verificar se o sistema apresenta a senha inicialmente de forma mascarada e permite sua visualização após o usuário clicar no ícone de olho.
+Verificar se o sistema permite uma nova tentativa de autenticação após o restabelecimento da conexão com a internet, sem exigir que o usuário reinicie o aplicativo.
 
 ## 3. Pré-condições
 
-- A tela de login deve estar disponível no cenário simulado.
-- O campo de senha deve estar disponível para preenchimento.
+- O aplicativo deve estar aberto na tela de login.
+- Deve existir um usuário previamente cadastrado.
+- O usuário deve possuir credenciais válidas.
+- O dispositivo deve estar sem conexão à internet.
 
 ## 4. Dados de teste
 
@@ -39,7 +41,11 @@ Verificar se o sistema apresenta a senha inicialmente de forma mascarada e permi
 
 ## 6. Resultado esperado
 
-O sistema deve apresentar a senha inicialmente de forma mascarada. Ao clicar no ícone de olho, deve exibir a senha em texto. Ao clicar novamente, deve ocultá-la.
+Após o restabelecimento da conexão com a internet:
+
+1. O sistema deve permitir uma nova tentativa de autenticação.
+2. O usuário deve conseguir realizar o login com as credenciais válidas.
+3. O aplicativo deve direcionar o usuário para a área principal, sem exigir que seja reiniciado.
 
 ## 7. Resultado obtido
 

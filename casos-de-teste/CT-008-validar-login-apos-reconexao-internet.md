@@ -78,7 +78,7 @@ Após o restabelecimento da conexão com a internet e o fechamento da mensagem d
 
 O indicador de carregamento desapareceu e o usuário foi direcionado para a área principal do aplicativo, sem exigir que o aplicativo fosse reiniciado.
 
-**Conclusão:** A correção simulada foi validada com sucesso. O comportamento esperado foi restabelecido.
+**10. Conclusão:** A correção simulada foi validada com sucesso. O comportamento esperado foi restabelecido.
 
 **Histórico de execução:**
 - Execução inicial: FAIL

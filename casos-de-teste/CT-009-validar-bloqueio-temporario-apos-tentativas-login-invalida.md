@@ -22,3 +22,72 @@ Verificar se o sistema controla corretamente as tentativas consecutivas de auten
 - O dispositivo deve possuir conexão com a internet.
 - O sistema deve estar configurado para bloquear temporariamente novas tentativas após três tentativas consecutivas com senha incorreta.
 - O tempo de bloqueio temporário deve ser de 5 minutos.
+
+## 4. Dados de teste
+
+- **E-mail:** eduardo.teste@email.com
+- **Senha correta:** Senha@123
+- **Senha incorreta:** SenhaErrada@123
+- **Quantidade de tentativas para bloqueio:** 3 tentativas consecutivas com senha incorreta.
+- **Tempo de bloqueio:** 5 minutos.
+- **Conexão:** Internet ativa.
+
+*Dados fictícios utilizados exclusivamente para o exercício.*
+
+## 5. Cenários de teste
+
+### CT-009.1 — Bloqueio após três tentativas consecutivas com senha incorreta
+
+**Passos para execução:**
+
+1. Acessar a tela de login.
+2. Informar o e-mail válido e cadastrado.
+3. Informar uma senha incorreta.
+4. Clicar no botão de login.
+5. Repetir o procedimento até completar três tentativas consecutivas com senha incorreta.
+6. Observar o comportamento do sistema.
+
+**Resultado esperado:**
+
+O sistema deve rejeitar as três tentativas, bloquear temporariamente novas tentativas por 5 minutos e apresentar uma mensagem informativa.
+
+### CT-009.2 — Login permitido após duas tentativas incorretas e uma correta
+
+**Passos para execução:**
+
+1. Acessar a tela de login.
+2. Informar o e-mail válido e cadastrado.
+3. Realizar duas tentativas consecutivas com senha incorreta.
+4. Na terceira tentativa, informar a senha correta.
+5. Clicar no botão de login.
+
+**Resultado esperado:**
+
+O sistema deve permitir a autenticação, direcionar o usuário para a área principal e reiniciar o contador de tentativas incorretas.
+
+### CT-009.3 — Bloqueio mantido durante o período de bloqueio temporário
+
+**Passos para execução:**
+
+1. Realizar três tentativas consecutivas com senha incorreta.
+2. Aguardar o bloqueio temporário ser aplicado.
+3. Antes do término dos 5 minutos, informar a senha correta.
+4. Tentar realizar o login.
+
+**Resultado esperado:**
+
+O sistema deve manter o bloqueio temporário, impedir a autenticação e apresentar uma mensagem informando que o acesso está temporariamente bloqueado.
+
+### CT-009.4 — Login permitido após o término do bloqueio temporário
+
+**Passos para execução:**
+
+1. Realizar três tentativas consecutivas com senha incorreta.
+2. Aguardar a aplicação do bloqueio temporário.
+3. Aguardar o término dos 5 minutos.
+4. Informar o e-mail e a senha corretos.
+5. Clicar no botão de login.
+
+**Resultado esperado:**
+
+O sistema deve permitir uma nova tentativa de autenticação e direcionar o usuário para a área principal do aplicativo.

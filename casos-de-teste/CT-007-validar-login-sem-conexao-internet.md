@@ -30,8 +30,6 @@ Verificar o comportamento do sistema ao ficar sem acesso a internet durante o pr
 
 ## 5. Passos para execução
 
-## 5. Passos para execução
-
 1. Acessar a tela de login.
 2. Informar um endereço de e-mail válido e previamente cadastrado.
 3. Informar a senha correspondente ao usuário.

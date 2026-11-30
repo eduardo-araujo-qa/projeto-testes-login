@@ -41,13 +41,21 @@ Verificar se o sistema apresenta a senha inicialmente de forma mascarada e permi
 
 O sistema deve apresentar a senha inicialmente de forma mascarada. Ao clicar no ícone de olho, deve exibir a senha em texto. Ao clicar novamente, deve ocultá-la.
 
-## 7. Resultado obtido
+## 7. Resultado obtido — Execução inicial
 
 A preencher durante a execução simulada do exercício.
+                  |
+                  v
+O sistema apresentou a senha de forma mascarada inicialmente. Ao clicar no ícone de olho, exibiu a senha em texto. Ao clicar novamente no ícone, voltou a apresentar a senha de forma mascarada.
 
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+          |
+          v
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu ao resultado esperado.
 
 ## 7. Resultado obtido
 

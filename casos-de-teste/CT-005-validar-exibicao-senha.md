@@ -16,10 +16,8 @@ Verificar se o sistema apresenta a senha inicialmente de forma mascarada e permi
 
 ## 3. Pré-condições
 
-- O aplicativo deve estar aberto na tela de login.
-- Deve existir um usuário previamente cadastrado.
-- O usuário deve possuir credenciais válidas.
-- O dispositivo deve estar sem conexão à internet.
+- A tela de login deve estar disponível no cenário simulado.
+- O campo de senha deve estar disponível para preenchimento.
 
 ## 4. Dados de teste
 
@@ -41,11 +39,7 @@ Verificar se o sistema apresenta a senha inicialmente de forma mascarada e permi
 
 ## 6. Resultado esperado
 
-Após o restabelecimento da conexão com a internet:
-
-1. O sistema deve permitir uma nova tentativa de autenticação.
-2. O usuário deve conseguir realizar o login com as credenciais válidas.
-3. O aplicativo deve direcionar o usuário para a área principal, sem exigir que seja reiniciado.
+O sistema deve apresentar a senha inicialmente de forma mascarada. Ao clicar no ícone de olho, deve exibir a senha em texto. Ao clicar novamente, deve ocultá-la.
 
 ## 7. Resultado obtido
 

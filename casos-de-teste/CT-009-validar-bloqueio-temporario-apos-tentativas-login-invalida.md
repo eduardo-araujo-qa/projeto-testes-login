@@ -126,8 +126,8 @@ Após o término do bloqueio temporário de cinco minutos, o usuário informou o
 
 ## 6. Resultado geral
 
-A correção simulada foi validada com sucesso. O comportamento esperado foi restabelecido.
+O comportamento apresentado nos 4 cenários correspondeu aos resultados esperados.
 
 **Histórico de execução:**
-- Execução inicial: PASS
-- Reteste após correção: PASS
+- Execução final: PASS
+

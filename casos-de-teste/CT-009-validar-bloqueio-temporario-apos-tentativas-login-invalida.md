@@ -51,6 +51,14 @@ Verificar se o sistema controla corretamente as tentativas consecutivas de auten
 
 O sistema deve rejeitar as três tentativas, bloquear temporariamente novas tentativas por 5 minutos e apresentar uma mensagem informativa.
 
+**Resultado obtido:**
+
+O sistema aplicou o bloqueio temporário após três tentativas consecutivas com senha incorreta, apresentou a mensagem informativa e desabilitou o botão de login.
+
+**Status:** APROVADO (PASS)
+
+**Observação:** Resultado baseado em cenário simulado.
+
 ### CT-009.2 — Login permitido após duas tentativas incorretas e uma correta
 
 **Passos para execução:**
@@ -65,6 +73,14 @@ O sistema deve rejeitar as três tentativas, bloquear temporariamente novas tent
 
 O sistema deve permitir a autenticação, direcionar o usuário para a área principal e reiniciar o contador de tentativas incorretas.
 
+**Resultado obtido:**
+
+Após duas tentativas consecutivas com senha incorreta, o usuário informou a senha correta na terceira tentativa. O sistema permitiu a autenticação e direcionou o usuário para a área principal.
+
+**Status:** APROVADO (PASS)
+
+**Observação:** Resultado baseado em cenário simulado.
+
 ### CT-009.3 — Bloqueio mantido durante o período de bloqueio temporário
 
 **Passos para execução:**
@@ -77,6 +93,14 @@ O sistema deve permitir a autenticação, direcionar o usuário para a área pri
 **Resultado esperado:**
 
 O sistema deve manter o bloqueio temporário, impedir a autenticação e apresentar uma mensagem informando que o acesso está temporariamente bloqueado.
+
+**Resultado obtido:**
+
+Após três tentativas consecutivas com senha incorreta, o sistema aplicou o bloqueio temporário de cinco minutos. Após dois minutos, mesmo informando a senha correta, o usuário permaneceu bloqueado e não conseguiu realizar a autenticação.
+
+**Status:** APROVADO (PASS)
+
+**Observação:** Resultado baseado em cenário simulado.
 
 ### CT-009.4 — Login permitido após o término do bloqueio temporário
 
@@ -91,3 +115,11 @@ O sistema deve manter o bloqueio temporário, impedir a autenticação e apresen
 **Resultado esperado:**
 
 O sistema deve permitir uma nova tentativa de autenticação e direcionar o usuário para a área principal do aplicativo.
+
+**Resultado obtido:**
+
+Após o término do bloqueio temporário de cinco minutos, o usuário informou o e-mail e a senha corretos. O sistema permitiu a autenticação e direcionou o usuário para a área principal do aplicativo.
+
+**Status:** APROVADO (PASS)
+
+**Observação:** Resultado baseado em cenário simulado.

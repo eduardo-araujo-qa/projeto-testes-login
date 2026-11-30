@@ -66,9 +66,11 @@ Observação: Não há captura de tela de um aplicativo real. O registro foi ela
 
 ## 9. Status do defeito
 
-**ABERTO (OPEN)**
+**Status inicial:** ABERTO (OPEN)
 
-Aguardando análise e correção no cenário proposto.
+Após a correção simulada e a aprovação no reteste do CT-008, o defeito foi encerrado.
+
+**Status final:** FECHADO (CLOSED)
 
 ## 10. Reteste e encerramento
 

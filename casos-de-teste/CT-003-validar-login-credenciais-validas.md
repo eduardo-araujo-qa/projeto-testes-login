@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** A EXECUTAR
+- **Status final:** APROVADO (PASS)
 
 ## 2. Objetivo
 
@@ -42,14 +42,6 @@ O sistema deve validar as credenciais informadas, permitir a autenticação e di
 
 ## 7. Resultado obtido
 
-A preencher durante a execução simulada do exercício.
-
-## 8. Resultado da execução
-
-**Status: A EXECUTAR**
-
-## 7. Resultado obtido
-
 O sistema validou corretamente as credenciais informadas, realizou a autenticação do usuário com sucesso e o direcionou para a área principal do aplicativo.
 
 ## 8. Resultado da execução
@@ -57,3 +49,16 @@ O sistema validou corretamente as credenciais informadas, realizou a autenticaç
 **Status: APROVADO (PASS)**
 
 O comportamento apresentado correspondeu ao resultado esperado.
+
+## 9. Reteste após correção (quando aplicável)
+
+Não aplicável. O teste foi aprovado na execução inicial e não houve necessidade de abertura de bug ou reteste.
+
+## 10. Conclusão
+
+O caso de teste foi aprovado na execução inicial, confirmando que o sistema permite a autenticação de usuários com credenciais válidas e realiza o direcionamento para a área principal do aplicativo.
+
+**Histórico de execução:**
+
+- Execução inicial: PASS
+- Reteste após correção: Não aplicável

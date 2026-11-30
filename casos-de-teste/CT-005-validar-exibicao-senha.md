@@ -12,7 +12,7 @@
 
 ## 2. Objetivo
 
-Verificar se o sistema permite uma nova tentativa de autenticação após o restabelecimento da conexão com a internet, sem exigir que o usuário reinicie o aplicativo.
+Verificar se o sistema apresenta a senha inicialmente de forma mascarada e permite sua visualização após o usuário clicar no ícone de olho.
 
 ## 3. Pré-condições
 

@@ -62,3 +62,21 @@ A preencher durante a execução simulada do exercício.
 ## 8. Resultado da execução
 
 **Status: A EXECUTAR**
+
+## 7. Resultado obtido
+
+**Durante a ausência de conexão com a internet:**
+
+1. O sistema impediu a autenticação do usuário.
+2. Exibiu a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
+
+**Após o restabelecimento da conexão:**
+
+1. O sistema permitiu a autenticação com as credenciais válidas.
+2. O usuário foi direcionado para a área principal do aplicativo.
+
+## 8. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+O comportamento apresentado correspondeu aos resultados esperados.

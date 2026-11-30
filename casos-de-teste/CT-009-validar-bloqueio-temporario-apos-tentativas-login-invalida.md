@@ -8,8 +8,7 @@
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** EXECUTADO — PASS
-
+- **Status final:** APROVADO (PASS)
 ## 2. Objetivo
 
 Verificar se o sistema controla corretamente as tentativas consecutivas de autenticação com senha incorreta, aplicando um bloqueio temporário de 5 minutos após três tentativas inválidas e permitindo novas tentativas após o término desse período.
@@ -124,23 +123,48 @@ Após o término do bloqueio temporário de cinco minutos, o usuário informou o
 
 **Observação:** Resultado baseado em cenário simulado.
 
-## 6. Resultado geral
+## 6. Resultado obtido
 
-Os quatro cenários avaliados apresentaram comportamentos correspondentes aos resultados esperados.
+Os quatro cenários executados apresentaram comportamentos correspondentes aos resultados esperados:
+
+- **CT-009.1:** O sistema aplicou o bloqueio temporário após três tentativas consecutivas com senha incorreta.
+- **CT-009.2:** O sistema permitiu a autenticação após duas tentativas incorretas e uma tentativa com senha correta.
+- **CT-009.3:** O sistema manteve o bloqueio durante o período de cinco minutos, mesmo com a utilização da senha correta.
+- **CT-009.4:** Após o término do bloqueio temporário, o sistema permitiu uma nova tentativa de autenticação com as credenciais válidas.
+
+## 7. Resultado da execução
+
+**Status: APROVADO (PASS)**
+
+Todos os quatro cenários apresentaram resultados compatíveis com os comportamentos esperados.
 
 **Resumo da execução:**
 
-| Cenário | Descrição | Resultado |
-|---|---|---|
-| CT-009.1 | Bloqueio após três tentativas incorretas | PASS |
-| CT-009.2 | Login permitido após duas tentativas incorretas e uma correta | PASS |
-| CT-009.3 | Bloqueio mantido durante os cinco minutos | PASS |
-| CT-009.4 | Login permitido após o término do bloqueio | PASS |
+| Cenário | Resultado |
+|---|---|
+| CT-009.1 | PASS |
+| CT-009.2 | PASS |
+| CT-009.3 | PASS |
+| CT-009.4 | PASS |
 
-**Histórico de execução:**
 - Cenários aprovados: 4
 - Cenários reprovados: 0
 - Bugs registrados: 0
-- Resultado final: PASS
+
+## 8. Reteste após correção (quando aplicável)
+
+Não aplicável. Todos os cenários foram aprovados na execução inicial e não houve necessidade de abertura de bug ou reteste.
+
+## 9. Conclusão
+
+O caso de teste foi aprovado na execução inicial em todos os quatro cenários, confirmando que o sistema controla corretamente as tentativas consecutivas de autenticação, aplica o bloqueio temporário de cinco minutos e permite novas tentativas após o término desse período.
+
+**Histórico de execução:**
+
+- Execução inicial: 4 cenários PASS
+- Cenários reprovados: 0
+- Bugs relacionados: Nenhum
+- Reteste após correção: Não aplicável
+- Resultado final: APROVADO (PASS)
 
 **Observação:** Todos os resultados apresentados neste documento são provenientes de uma simulação realizada como exercício prático de estudo de QA, e não de testes executados em um aplicativo real.

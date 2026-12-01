@@ -8,7 +8,7 @@
 - **Caso de teste relacionado:** CT-001
 - **Tipo:** Defeito funcional
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** FECHADO (CLOSED)
+- **Status inicial:** ABERTO (OPEN)
 
 ## 2. Descrição
 

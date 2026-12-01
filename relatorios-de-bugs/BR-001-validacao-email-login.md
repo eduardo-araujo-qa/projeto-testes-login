@@ -6,6 +6,9 @@
 - **Título:** Sistema permite prosseguir com e-mail em formato inválido
 - **Módulo:** Autenticação
 - **Caso de teste relacionado:** CT-001
+- **Ambiente:** Aplicativo mobile — cenário simulado
+- **Severidade:** Média
+- **Prioridade:** Baixa
 - **Tipo:** Defeito funcional
 - **Origem:** Exercício prático de estudo de QA
 - **Status inicial:** ABERTO (OPEN)

@@ -9,6 +9,7 @@
 - **Abordagem:** Teste manual
 - **Origem:** Exercício prático de estudo de QA
 - **Status final:** APROVADO (PASS)
+
 ## 2. Objetivo
 
 Verificar se o sistema controla corretamente as tentativas consecutivas de autenticação com senha incorreta, aplicando um bloqueio temporário de 5 minutos após três tentativas inválidas e permitindo novas tentativas após o término desse período.

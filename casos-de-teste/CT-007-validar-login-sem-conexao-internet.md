@@ -3,7 +3,7 @@
 ## 1. Identificação
 
 - **ID:** CT-007
-- **Título:** Validar login sem acesso a internet
+- **Título:** Validar login sem acesso à internet
 - **Módulo:** Autenticação
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual

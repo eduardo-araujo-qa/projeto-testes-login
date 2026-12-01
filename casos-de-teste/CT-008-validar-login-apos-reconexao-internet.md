@@ -30,15 +30,18 @@ Verificar se o sistema permite uma nova tentativa de autenticação após o rest
 
 ## 5. Passos para execução
 
-1. Acessar a tela de login.
-2. Informar um endereço de e-mail válido e previamente cadastrado.
-3. Informar a senha correspondente ao usuário.
-4. Clicar no botão de login.
-5. Verificar se o sistema exibe a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
-6. Habilitar a conexão com a internet.
-7. Clicar no botão de login novamente.
-8. Verificar se o sistema realiza a autenticação do usuário.
-9. Verificar se o usuário é direcionado para a área principal do aplicativo.
+1. Acessar a tela de login do aplicativo.
+2. Informar um e-mail válido.
+3. Informar a senha correspondente.
+4. Desabilitar a conexão com a internet.
+5. Clicar no botão de login.
+6. Verificar se o sistema apresenta a mensagem: "Não foi possível conectar. Verifique sua conexão com a internet e tente novamente."
+7. Habilitar novamente a conexão com a internet.
+8. Fechar a mensagem de erro exibida pelo sistema.
+9. Clicar novamente no botão de login.
+10. Verificar se o sistema permite realizar uma nova tentativa de autenticação.
+11. Verificar se o usuário é autenticado corretamente.
+12. Verificar se o aplicativo direciona o usuário para a área principal.
 
 ## 6. Resultado esperado
 

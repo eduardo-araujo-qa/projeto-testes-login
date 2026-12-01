@@ -43,7 +43,7 @@ Verificar se o sistema encerra corretamente a sessão do usuário após a utiliz
 3. Acessar a área principal do aplicativo.
 4. Localizar e selecionar a opção Sair (Logout).
 5. Verificar se o aplicativo retorna à tela de login.
-6. Pressionar o botão voltar do dispositivo.
+6. Pressionar o botão voltar do dispositivo Android.
 7. Observar se o usuário consegue retornar à área autenticada.
 
 **Resultado esperado:**

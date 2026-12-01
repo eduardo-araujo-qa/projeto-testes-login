@@ -7,7 +7,7 @@
 - **Módulo:** Autenticação
 - **Tipo de teste:** Funcional
 - **Abordagem:** Teste manual
-- **Plataformas:** Android e iOS
+- **Plataformas:** Android (cobertura documentada).
 - **Origem:** Exercício prático de estudo de QA
 - **Status final:** APROVADO (PASS após reteste)
 
@@ -28,7 +28,7 @@ Verificar se o sistema encerra corretamente a sessão do usuário após a utiliz
 - **E-mail:** eduardo.teste@email.com
 - **Senha:** Senha@123
 - **Ação:** Sair (Logout)
-- **Plataformas:** Android e iOS.
+- **Plataforma considerada nos cenários documentados:** Android.
 
 *Dados fictícios utilizados exclusivamente para o exercício.*
 
@@ -66,7 +66,9 @@ Após a correção simulada, o usuário realizou logout e retornou à tela de lo
 
 **Status final do cenário:** PASS APÓS RETESTE.
 
-**Observação:** Este cenário considera especificamente o botão voltar do sistema operacional Android. O comportamento não deve ser considerado validado no iOS por meio deste cenário.
+**Observação sobre a plataforma:**
+
+Este cenário foi elaborado considerando o comportamento do botão voltar do sistema operacional Android. A execução simulada e o reteste documentados referem-se exclusivamente a essa plataforma. O comportamento equivalente no iOS não foi validado neste cenário.
 
 ### CT-010.2 — Validar encerramento da sessão após fechar e abrir novamente o aplicativo
 
@@ -163,6 +165,10 @@ O caso de teste foi aprovado após a correção simulada do defeito identificado
 Os cenários CT-010.2 e CT-010.3 foram aprovados na execução inicial, confirmando que o aplicativo mantém a sessão encerrada após ser fechado e reaberto e apresenta corretamente os campos de e-mail e senha após o logout.
 
 O reteste do CT-010.1 também foi aprovado, confirmando que o usuário não consegue retornar à área autenticada utilizando o botão voltar do Android após realizar logout.
+
+**Limitação de cobertura de plataforma:**
+
+A cobertura documentada deste caso de teste considera o Android. Embora o projeto tenha como objetivo contemplar aplicativos Android e iOS, não há resultados de execução específicos do iOS registrados neste documento. Portanto, a validação no iOS permanece pendente.
 
 **Histórico de execução:**
 

@@ -1,10 +1,10 @@
 
-# BR-004 — Sistema permite autenticação com senha vazia
+# BR-004 — Sistema permite autenticação com o campo de senha vazio
 
 ## 1. Identificação do defeito
 
 - **ID:** BR-004
-- **Título:** Sistema permite autenticação mesmo com o campo de senha vazio
+- **Título:** Sistema permite autenticação com o campo de senha vazio
 - **Módulo:** Autenticação
 - **Caso de teste relacionado:** CT-002.2
 - **Ambiente:** Aplicativo mobile — cenário simulado

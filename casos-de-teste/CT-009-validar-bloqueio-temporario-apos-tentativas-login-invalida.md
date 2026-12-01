@@ -123,15 +123,6 @@ Após o término do bloqueio temporário de cinco minutos, o usuário informou o
 
 **Observação:** Resultado baseado em cenário simulado.
 
-## 6. Resultado obtido
-
-Os quatro cenários executados apresentaram comportamentos correspondentes aos resultados esperados:
-
-- **CT-009.1:** O sistema aplicou o bloqueio temporário após três tentativas consecutivas com senha incorreta.
-- **CT-009.2:** O sistema permitiu a autenticação após duas tentativas incorretas e uma tentativa com senha correta.
-- **CT-009.3:** O sistema manteve o bloqueio durante o período de cinco minutos, mesmo com a utilização da senha correta.
-- **CT-009.4:** Após o término do bloqueio temporário, o sistema permitiu uma nova tentativa de autenticação com as credenciais válidas.
-
 ## 7. Resultado obtido
 
 Os quatro cenários foram executados com sucesso. O sistema apresentou os comportamentos esperados em relação ao bloqueio temporário após tentativas consecutivas de login com senha inválida.

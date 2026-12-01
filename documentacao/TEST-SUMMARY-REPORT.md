@@ -9,7 +9,7 @@
 - **Plataformas previstas:** Android e iOS
 - **Natureza da execução:** Simulada
 
-## 2. Objetivos
+## 2. Objetivo
 
 Apresentar uma visão consolidada dos resultados dos testes funcionais realizados na funcionalidade de login, incluindo cenários avaliados, resultados obtidos, defeitos identificados, retestes e conclusão geral.
 

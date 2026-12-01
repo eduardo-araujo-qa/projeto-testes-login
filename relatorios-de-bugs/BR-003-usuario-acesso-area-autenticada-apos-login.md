@@ -5,12 +5,13 @@
 - **ID:** BR-003
 - **Título:** Usuário consegue acessar a área autenticada após realizar logout utilizando o botão voltar do Android.
 - **Módulo:** Autenticação
-- **Tipo:** Bug funcional
+- **Caso de teste relacionado:** CT-010.1
+- **Ambiente:** Aplicativo mobile — cenário simulado
 - **Severidade:** Alta
 - **Prioridade:** Alta
-- **Status:** FECHADO (CLOSED)
-- **Caso de teste relacionado:** CT-010.1
+- **Tipo:** Bug funcional
 - **Origem:** Exercício prático de estudo de QA
+- **Status:** FECHADO (CLOSED)
 
 ## 2. Descrição
 

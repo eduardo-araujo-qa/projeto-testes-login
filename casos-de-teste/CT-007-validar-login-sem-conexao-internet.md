@@ -1,4 +1,4 @@
-# CT-007 — Validar login sem acesso a internet
+# CT-007 — Validar login sem acesso à internet
 
 ## 1. Identificação
 

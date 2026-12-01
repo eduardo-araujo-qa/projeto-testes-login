@@ -123,6 +123,15 @@ Após o término do bloqueio temporário de cinco minutos, o usuário informou o
 
 **Observação:** Resultado baseado em cenário simulado.
 
+## 6. Resumo dos cenários executados
+
+| Cenário | Descrição | Status |
+|---|---|---|
+| CT-009.1 | Bloqueio após três tentativas consecutivas com senha incorreta | PASS |
+| CT-009.2 | Login permitido após duas tentativas incorretas e uma correta | PASS |
+| CT-009.3 | Bloqueio mantido durante o período de cinco minutos | PASS |
+| CT-009.4 | Login permitido após o término do bloqueio temporário | PASS |
+
 ## 7. Resultado obtido
 
 Os quatro cenários foram executados com sucesso. O sistema apresentou os comportamentos esperados em relação ao bloqueio temporário após tentativas consecutivas de login com senha inválida.

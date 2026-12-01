@@ -11,7 +11,7 @@
 - **Prioridade:** Média
 - **Tipo:** Defeito funcional
 - **Origem:** Exercício prático de estudo de QA
-- **Status:** ABERTO (OPEN)
+- **Status:** FECHADO (CLOSED)
 
 ## 2. Descrição do defeito
 

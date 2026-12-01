@@ -35,7 +35,7 @@ A funcionalidade de login contempla:
 - Elaboração de 10 casos de teste (CT-001 a CT-010).
 - Execução simulada dos cenários de teste.
 - Registro de resultados aprovados (PASS) e reprovados (FAIL).
-- Elaboração de 3 relatórios de bugs (BR-001 a BR-003).
+- Elaboração de 4 relatórios de bugs (BR-001 a BR-004).
 - Documentação de correções e retestes.
 - Organização dos documentos em pastas específicas.
 

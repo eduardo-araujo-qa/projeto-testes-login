@@ -18,8 +18,6 @@ O projeto foi desenvolvido como parte do meu processo de aprendizado e preparaç
 
 ## Escopo dos testes
 
-A funcionalidade de login contempla:
-
 - Validação do formato do e-mail.
 - Validação de campos obrigatórios.
 - Autenticação com credenciais válidas e inválidas.
@@ -34,9 +32,10 @@ A funcionalidade de login contempla:
 
 - Elaboração de 10 casos de teste (CT-001 a CT-010).
 - Execução simulada dos cenários de teste.
-- Registro de resultados aprovados (PASS) e reprovados (FAIL).
+- Registro de resultados PASS e FAIL.
 - Elaboração de 4 relatórios de bugs (BR-001 a BR-004).
 - Documentação de correções e retestes.
+- Elaboração do Test Summary Report.
 - Organização dos documentos em pastas específicas.
 
 ## Estrutura do projeto
@@ -51,7 +50,8 @@ projeto-testes-login/
 │   └── README.md
 │
 ├── documentacao/
-│   └── README.md
+│   ├── README.md
+│   └── TEST-SUMMARY-REPORT.md
 │
 ├── evidencias/
 │   └── README.md
@@ -60,6 +60,7 @@ projeto-testes-login/
     ├── BR-001
     ├── BR-002
     ├── BR-003
+    ├── BR-004
     └── README.md
 ```
 
@@ -67,7 +68,7 @@ projeto-testes-login/
 
 - GitHub: organização e versionamento da documentação.
 - Testes manuais: elaboração e execução de cenários.
-- Documentação de QA: casos de teste e relatórios de bugs.
+- Documentação de QA: casos de teste, relatórios de bugs e Test Summary Report.
 - Técnicas de análise: comparação entre resultado esperado e resultado obtido.
 
 ## Observação sobre o projeto
